@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Itsonlywater · Propuesta de Pneuma Estudio</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --fondo:#1d1c1a;
+    --texto:#cdc8bf;
+    --suave:#8c877e;
+    --blanco:#f1ede6;
+    --acento:#e8743b; /* naranja de la casa */
+    --col:640px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--fondo)}
+  body{background:var(--fondo);color:var(--texto);font-family:Newsreader,Georgia,serif;font-weight:300;font-size:21px;line-height:1.62;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  img{display:block;width:100%;height:auto}
+  .col{max-width:calc(var(--col) + 64px);margin:0 auto;padding:0 32px}
+  .ancho{max-width:1040px;margin:0 auto;padding:0 32px}
+
+  .antes{font-family:"Hanken Grotesk",sans-serif;font-weight:400;font-size:15px;color:var(--suave);line-height:1.3}
+  h1,h2,h3{font-family:"Hanken Grotesk",sans-serif;font-weight:300;color:var(--blanco);letter-spacing:-.02em;line-height:1.1}
+  h1{font-size:68px;margin-top:14px}
+  h2{font-size:44px;margin-top:14px;white-space:nowrap}
+
+  section.col,section.ancho{padding-top:170px}
+
+  /* portada */
+  .portada{min-height:74vh;max-width:calc(var(--col) + 64px);margin:0 auto;display:flex;flex-direction:column;justify-content:flex-end;padding:80px 32px 110px}
+  .portada .sub{font-style:italic;font-size:22px;color:var(--suave);margin-top:18px}
+
+  .entrada{margin-top:34px;max-width:34em}
+  .entrada + .entrada{margin-top:20px}
+
+  /* puntos */
+  .puntos{list-style:none;margin-top:84px}
+  .punto{display:grid;grid-template-columns:52px 1fr;padding:0 0 64px}
+  .num{font-family:"Hanken Grotesk",sans-serif;font-weight:400;font-size:15px;color:var(--suave);line-height:2.1}
+  .punto h3{font-size:26px;font-weight:400;letter-spacing:-.01em;line-height:1.3}
+  .hoy{margin-top:12px}
+  .hoy em{font-style:italic;color:var(--acento);margin-right:4px}
+  .cita{margin:22px 0 0 1.2em;font-style:italic;font-size:24px;line-height:1.4;color:var(--blanco)}
+
+  /* gráfico */
+  .grafico{grid-column:2;margin-top:34px}
+  .barras{display:grid;grid-template-columns:repeat(19,1fr);gap:6px;align-items:end;height:110px}
+  .barras div{background:#4a4743;border-radius:2px}
+  .barras div.cero{background:var(--acento);height:3px}
+  .ejes{display:grid;grid-template-columns:repeat(19,1fr);gap:6px;margin-top:12px;font-family:"Hanken Grotesk",sans-serif;font-size:14px;color:var(--suave)}
+  .ejes span{grid-column:span 7}
+  .ejes span.hueco{grid-column:13 / span 3;color:var(--acento);text-align:center;white-space:nowrap}
+
+  /* feed: columnas desplazadas */
+  .ancho > .antes,.ancho > h2,.ancho > div:not(.feed){max-width:var(--col);margin-left:auto;margin-right:auto}
+  .feed{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:64px;padding-bottom:40px}
+  .feed img{border-radius:3px}
+  .feed img:nth-child(4n+2),.feed img:nth-child(4n+4){transform:translateY(40px)}
+
+  /* cierre */
+  .contacto{display:flex;gap:56px;margin-top:110px}
+  .contacto a{font-family:"Hanken Grotesk",sans-serif;font-weight:400;color:var(--blanco);font-size:19px;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .3s}
+  .contacto a:hover{border-color:var(--acento)}
+  .datos{font-family:"Hanken Grotesk",sans-serif;font-size:15px;color:var(--suave);margin-top:14px}
+  .firma{text-align:center;padding:190px 0 90px}
+  .firma img{width:160px;height:auto;opacity:.7;margin:0 auto}
+
+  /* aparición suave al bajar */
+  .aparece{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}
+  .aparece.visto{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.aparece{opacity:1;transform:none;transition:none}}
+
+  @media (max-width:640px){
+    body{font-size:19px}
+    h1{font-size:46px} h2{font-size:32px;white-space:normal}
+    section.col,section.ancho{padding-top:120px}
+    .punto{grid-template-columns:36px 1fr}
+    .feed{grid-template-columns:repeat(2,1fr);gap:10px}
+    .feed img:nth-child(odd){transform:none}
+    .feed img:nth-child(even){transform:translateY(28px)}
+    .contacto{gap:40px}
+  }
+</style>
+</head>
+<body>
+
+<header class="portada">
+  <p class="antes">Una propuesta para</p>
+  <h1>Casa Itsonlywater</h1>
+  <p class="sub">Pneuma Estudio · diciembre 2026</p>
+</header>
+
+<div class="ancho">
+  <img src="img/casa-foto.jpg" alt="La casa, en blanco y negro, desde la calle">
+</div>
+
+<section class="col">
+  <p class="antes">La propuesta.</p>
+  <h2>Lo que os proponemos</h2>
+  <p class="entrada">La casa tiene un lugar con carácter, buenas fotos y una comunidad de 20.000 personas detrás. En cada punto, lo que os proponemos y lo que hoy no funciona.</p>
+
+  <ol class="puntos">
+    <li class="punto">
+      <span class="num">1/</span>
+      <div>
+        <h3>Ordenar la cuenta</h3>
+        <p class="hoy"><em>Hoy</em>quien entra ve una casa bonita, pero no sabe qué puede vivir allí ni cómo reservar. La biografía nombra estancias y residencias, sin explicarlas ni llevar a ningún sitio:</p>
+        <p class="cita">«Short &amp; long stays. Artist residencies.»</p>
+      </div>
+    </li>
+
+    <li class="punto">
+      <span class="num">2/</span>
+      <div>
+        <h3>Lo esencial, a la vista</h3>
+        <p class="hoy"><em>Hoy</em>quien llega por primera vez decide en pocos segundos si sigue mirando, y para entender la casa tiene que escribiros.</p>
+      </div>
+    </li>
+
+    <li class="punto">
+      <span class="num">3/</span>
+      <div>
+        <h3>El mismo orden en la web</h3>
+        <p class="hoy"><em>Hoy</em>la casa es una frase y un «contact us». Los packs son solo un título, sin qué incluyen, cuándo son ni cuánto cuestan:</p>
+        <p class="cita">«Pack Casa + Longboard Workshop.»</p>
+      </div>
+    </li>
+
+    <li class="punto">
+      <span class="num">4/</span>
+      <div>
+        <h3>Las experiencias de los huéspedes</h3>
+        <p class="hoy"><em>Hoy</em>lo que cuentan quienes pasan por la casa se queda en un comentario:</p>
+        <p class="cita">«quiero volver yaaaa!!!!»</p>
+      </div>
+    </li>
+
+    <li class="punto">
+      <span class="num">5/</span>
+      <div>
+        <h3>El contacto, antes y después</h3>
+        <p class="hoy"><em>Hoy</em>no hay un camino claro entre la primera pregunta y la reserva. Y cuando un huésped se va, nadie le pide su reseña. Se pierde lo que más pesa para quien está pensando en venir: la palabra de alguien que ya ha estado.</p>
+      </div>
+    </li>
+
+    <li class="punto">
+      <span class="num">6/</span>
+      <div>
+        <h3>La cuenta, viva todo el año</h3>
+        <p class="hoy"><em>Hoy</em>la cuenta se para cuando no hay tiempo. Del 3 de mayo al 26 de septiembre no hubo ninguna publicación, justo cuando más gente busca dónde quedarse en Conil.</p>
+      </div>
+      <div class="grafico" aria-label="Publicaciones por mes, junio 2025 a diciembre 2026">
+        <div class="barras" id="barras"></div>
+        <div class="ejes"><span>2025</span><span style="grid-column:span 5">2026</span><span class="hueco">jun – ago: 0</span></div>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="ancho">
+  <p class="antes">Lo que ya tenéis.</p>
+  <h2>La casa se ve bien</h2>
+  <div style="max-width:var(--col);margin:0 auto"><p class="entrada">Las fotos son buenas y el feed tiene coherencia. El material está. Falta ordenarlo y contarlo.</p></div>
+  <div class="feed">
+    <img src="img/feed-1.jpg" alt=""><img src="img/feed-2.jpg" alt=""><img src="img/feed-3.jpg" alt=""><img src="img/feed-4.jpg" alt="">
+    <img src="img/feed-5.jpg" alt=""><img src="img/feed-6.jpg" alt=""><img src="img/feed-7.jpg" alt=""><img src="img/feed-8.jpg" alt="">
+  </div>
+</section>
+
+
+<section class="col">
+  <p class="antes">Cómo lo hacemos.</p>
+  <h2>Primero, entender la casa</h2>
+  <p class="entrada">Empezamos con una auditoría a fondo. De ahí sacamos lo esencial y construimos una comunicación con vuestra voz, cuidada y constante.</p>
+  <p class="entrada">Así la casa aparece todo el año, contada de la misma forma en la cuenta, en la web y en cada mensaje.</p>
+</section>
+<section class="col">
+  <p class="antes">Cómo trabajamos.</p>
+  <h2>Poco y bien hecho</h2>
+  <p class="entrada">Primero decidimos qué tiene que lograr la comunicación del proyecto. Después le damos una forma coherente y cuidada.</p>
+  <p class="entrada" style="margin-top:90px">Podéis contestarnos por email o por WhatsApp.</p>
+  <nav class="contacto" style="margin-top:28px">
+    <a href="mailto:loucruda@gmail.com?subject=Propuesta%20Casa%20Itsonlywater">Email</a>
+    <a href="https://wa.me/34722610694" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+  <p class="datos">loucruda@gmail.com · +34 722 610 694</p>
+</section>
+<p class="firma"><img src="img/pneuma.png" alt="Pneuma Estudio"></p>
+
+<script>
+  // publicaciones por mes en @casaitsonlywater, jun 2025 – dic 2026 (33 en total)
+  const datos = [1,6,1,2,1,3,4, 3,0,2,1,1,0,0,0,1,2,4,1];
+  const max = Math.max(...datos), b = document.getElementById('barras');
+  datos.forEach(n => {
+    const d = document.createElement('div');
+    if (n === 0) d.className = 'cero'; else d.style.height = (n / max * 100) + '%';
+    b.appendChild(d);
+  });
+</script>
+<script>
+  // aparición suave al bajar
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); obs.unobserve(e.target); } }), {threshold:.15});
+  document.querySelectorAll('.antes, h2, .entrada, .punto, .feed, .contacto').forEach(el => { el.classList.add('aparece'); obs.observe(el); });
+</script>
+</body>
+</html>
