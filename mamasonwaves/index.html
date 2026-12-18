@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cinco preguntas · Pneuma Estudio</title>
+<link rel="icon" href="/favicon-32.png">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&display=swap" rel="stylesheet">
+<style>
+  :root{--fondo:#1d1c1a;--texto:#cdc8bf;--suave:#8c877e;--blanco:#f1ede6;--linea:#4a4743}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--fondo);color:var(--texto);font:300 20px/1.6 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+  main{max-width:704px;margin:0 auto;padding:120px 32px 80px}
+  .antes{font:400 15px "Hanken Grotesk",sans-serif;color:var(--suave)}
+  h1{font:300 52px/1.1 "Hanken Grotesk",sans-serif;letter-spacing:-.02em;color:var(--blanco);margin-top:14px}
+  .entrada{margin-top:28px;max-width:34em}
+  fieldset{border:0;margin-top:64px}
+  legend{font:400 22px/1.3 "Hanken Grotesk",sans-serif;color:var(--blanco)}
+  .ayuda{font:400 15px "Hanken Grotesk",sans-serif;color:var(--suave);margin-top:6px}
+  label.op{display:flex;gap:14px;align-items:flex-start;margin-top:14px;cursor:pointer}
+  label.op input{margin-top:7px;accent-color:#cdc8bf;width:18px;height:18px;flex:none}
+  input[type=text],textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--linea);color:var(--blanco);font:italic 300 20px Newsreader,serif;padding:8px 0;outline:none;margin-top:14px}
+  input[type=text]:focus,textarea:focus{border-color:var(--suave)}
+  .otro{margin-top:4px}
+  button{margin-top:72px;background:none;border:0;border-bottom:1px solid var(--blanco);color:var(--blanco);font:400 19px "Hanken Grotesk",sans-serif;padding:6px 0;cursor:pointer;min-height:44px}
+  #estado{margin-top:20px;font:400 15px "Hanken Grotesk",sans-serif;color:var(--suave);min-height:1.4em}
+  .hp{position:absolute;left:-9999px}
+  .logo{display:flex;justify-content:center;padding:100px 0 60px}
+  .logo img{width:150px}
+  @media (max-width:640px){main{padding-top:80px}h1{font-size:38px}}
+</style>
+</head>
+<body>
+<main>
+  <p class="antes" id="para">Para Mamas on Waves</p>
+  <h1>Cinco preguntas</h1>
+  <p class="entrada">Te llevará unos tres minutos. Nos ayuda a saber si podemos serte útiles.</p>
+
+  <form id="f">
+    <fieldset>
+      <legend>¿Quién lleva hoy la comunicación de Mamas on Waves?</legend>
+      <label class="op"><input type="radio" name="quien" value="Yo, y me gusta hacerlo">Yo, y me gusta hacerlo</label>
+      <label class="op"><input type="radio" name="quien" value="Yo, porque no hay nadie más">Yo, porque no hay nadie más</label>
+      <label class="op"><input type="radio" name="quien" value="Yo, con ayuda puntual">Yo, con ayuda puntual</label>
+      <label class="op"><input type="radio" name="quien" value="Otra persona">Otra persona</label>
+      <input type="text" class="otro" name="quien_otro" placeholder="Otro" aria-label="Otro">
+    </fieldset>
+
+    <fieldset>
+      <legend>¿Qué te gustaría conseguir este año?</legend>
+      <p class="ayuda">Puedes marcar varias.</p>
+      <label class="op"><input type="checkbox" name="conseguir" value="Que me conozca más gente adecuada">Que me conozca más gente adecuada</label>
+      <label class="op"><input type="checkbox" name="conseguir" value="Lanzar algo nuevo">Lanzar algo nuevo</label>
+      <label class="op"><input type="checkbox" name="conseguir" value="Una imagen coherente en todos los sitios">Una imagen coherente en todos los sitios</label>
+      <label class="op"><input type="checkbox" name="conseguir" value="Dejar de pensar en las redes">Dejar de pensar en las redes</label>
+      <label class="op"><input type="checkbox" name="conseguir" value="Seguir como estoy">Seguir como estoy</label>
+      <input type="text" class="otro" name="conseguir_otro" placeholder="Otro" aria-label="Otro">
+    </fieldset>
+
+    <fieldset>
+      <legend>¿Qué es lo que más te pesa hoy de la comunicación?</legend>
+      <p class="ayuda">Puedes marcar varias.</p>
+      <label class="op"><input type="checkbox" name="pesa" value="No saber qué publicar">No saber qué publicar</label>
+      <label class="op"><input type="checkbox" name="pesa" value="No tener tiempo">No tener tiempo</label>
+      <label class="op"><input type="checkbox" name="pesa" value="Que no se parece a mí">Que no se parece a mí</label>
+      <label class="op"><input type="checkbox" name="pesa" value="No ver resultados">No ver resultados</label>
+      <input type="text" class="otro" name="pesa_otro" placeholder="Otro" aria-label="Otro">
+    </fieldset>
+
+    <fieldset>
+      <legend>Si alguien de confianza se ocupara, ¿qué le dejarías?</legend>
+      <label class="op"><input type="radio" name="delegar" value="Todo: no quiero pensar en redes">Todo: no quiero pensar en redes</label>
+      <label class="op"><input type="radio" name="delegar" value="Los contenidos; publicar y responder lo hago yo">Los contenidos; publicar y responder lo hago yo</label>
+      <label class="op"><input type="radio" name="delegar" value="Solo una base clara para seguir yo">Solo una base clara para seguir yo</label>
+      <label class="op"><input type="radio" name="delegar" value="Prefiero seguir llevándolo yo">Prefiero seguir llevándolo yo</label>
+      <input type="text" class="otro" name="delegar_otro" placeholder="Otro" aria-label="Otro">
+    </fieldset>
+
+    <fieldset>
+      <legend>Si un día contaras con esa ayuda cada mes, ¿cuánto podrías dedicarle?</legend>
+      <label class="op"><input type="radio" name="invertir" value="Menos de 200 €">Menos de 200 €</label>
+      <label class="op"><input type="radio" name="invertir" value="De 200 a 400 €">De 200 a 400 €</label>
+      <label class="op"><input type="radio" name="invertir" value="De 400 a 700 €">De 400 a 700 €</label>
+      <label class="op"><input type="radio" name="invertir" value="Más de 700 €">Más de 700 €</label>
+      <label class="op"><input type="radio" name="invertir" value="Aún no lo sé">Aún no lo sé</label>
+    </fieldset>
+
+    <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button>Enviar</button>
+    <p id="estado" role="status"></p>
+  </form>
+</main>
+<footer class="logo"><img src="pneuma.png" alt="Pneuma"></footer>
+<script>
+  // ?p=Nombre del proyecto  ?c=código
+  const q = new URLSearchParams(location.search), proyecto = q.get("p") || "Mamas on Waves", codigo = q.get("c") || "";
+  if (proyecto) document.getElementById("para").textContent = "Para " + proyecto;
+  const ENDPOINT = "https://formsubmit.co/ajax/e65d2fcea8449f22d0556cdd7ce7f854";
+  document.getElementById("f").addEventListener("submit", async e => {
+    e.preventDefault();
+    const fd = new FormData(e.target), est = document.getElementById("estado");
+    if (fd.get("_honey")) return;
+    const todos = k => fd.getAll(k).join(" · ");
+    const body = {_subject: "Formulario previo" + (proyecto ? ": " + proyecto : ""), _template: "table",
+      proyecto, codigo, quien: [fd.get("quien"), fd.get("quien_otro")].filter(Boolean).join(" · "),
+      delegar: [fd.get("delegar"), fd.get("delegar_otro")].filter(Boolean).join(" · "),
+      conseguir: [todos("conseguir"), fd.get("conseguir_otro")].filter(Boolean).join(" · "),
+      pesa: [todos("pesa"), fd.get("pesa_otro")].filter(Boolean).join(" · "),
+      invertir: fd.get("invertir") || ""};
+    est.textContent = "Enviando…";
+    try {
+      const r = await fetch(ENDPOINT, {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify(body)});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) !== "true") throw 0;
+      e.target.querySelector("button").remove();
+      est.textContent = "Recibido, gracias. Te escribimos pronto.";
+    } catch { est.textContent = "No se ha podido enviar. Prueba de nuevo en un momento."; }
+  });
+</script>
+</body>
+</html>
